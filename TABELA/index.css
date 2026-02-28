@@ -1,0 +1,22 @@
+body{
+    background-color: lightpink;
+}
+table {
+    width: 75%;
+    border: 10px solid black;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+}
+th{
+    background-color: lightcoral;
+}
+td{
+    background-color: white;
+}
+.filmes tbody th {
+    background-color: lightgray;
+}
